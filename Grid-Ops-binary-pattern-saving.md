@@ -1,3 +1,5 @@
+Storing the states of multiple rows of 16 buttons in pages. 
+
 With a row of 16 buttons, it is possible to store each row in one pattern slot as a 16-bit binary number. 6 rows of 16 steps * 8 trigger pages (768 values) may be stored in just 48 Teletype pattern slots. Pattern values 0-5 store page 1, 6-11 page 2, etc.
 
 ## Create buttons
@@ -31,3 +33,7 @@ With a row of 16 buttons, it is possible to store each row in one pattern slot a
 `#7`  
 `K + A / I 16`  
 `G.BTN.V I BGET P K WRP I 0 15`  
+
+**1** - Each time this is run it is being iterated for each of the 96 buttons. Set `K` to the page-pattern offset + current button's row number. 
+
+**2** - Set the current button's (`G.BTN.V I`) value to the bit (`WRP I 0 15`) from the number from the pattern for the button's row, offset by the current page (`P K`).
