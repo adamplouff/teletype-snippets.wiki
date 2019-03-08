@@ -1,6 +1,6 @@
 Storing the states of multiple rows of 16 buttons in pages. 
 
-With a row of 16 buttons, it is possible to store each row in one pattern slot as a 16-bit binary number. 6 rows of 16 steps * 8 pages (768 values) may be stored in just 48 Teletype pattern slots. Pattern values 0-5 store page 1, 6-11 page 2, etc.
+With a row of 16 buttons, it is possible to store each row in one pattern slot as a 16-bit binary number. 6 rows of 16 steps * 8 pages (768 values) may be stored in just 48 Teletype pattern slots. Page 1 stores to pattern slots 0-5 store page 1, page 2 to 6-11, etc.
 
 ## Create buttons
 `#I`  
