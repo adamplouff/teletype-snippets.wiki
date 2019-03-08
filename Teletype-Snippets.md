@@ -1,0 +1,1 @@
+Personal archive of code bits for the [Teletype](https://monome.org/docs/modular/teletype/) eurorack module. Much smarter people than me share on [Lines](https://llllllll.co/t/teletype-code-exchange/).
