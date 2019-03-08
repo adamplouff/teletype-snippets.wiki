@@ -34,6 +34,6 @@ With a row of 16 buttons, it is possible to store each row in one pattern slot a
 `K + A / I 16`  
 `G.BTN.V I BGET P K WRP I 0 15`  
 
-**1** - Each time this is run it is being iterated for each of the 96 buttons. Set `K` to the page-pattern offset + current button's row number. 
+**1** - Each time this is run it is being iterated for each of the 96 buttons. Set `K` to the page-pattern offset + current button's row number. The row number comes Teletype rounds decimal places values down so `I` with a value less than 16 becomes 0, 16-31 becomes 1, 32-47 becomes 3.
 
 **2** - Set the current button's (`G.BTN.V I`) value to the bit (`WRP I 0 15`) from the number from the pattern for the button's row, offset by the current page (`P K`).
