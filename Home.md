@@ -1,1 +1,1 @@
-Personal archive of code bits for the [Teletype](https://monome.org/docs/modular/teletype/) eurorack module. Way smarter people with way smarter ideas share on [Lines](https://llllllll.co/t/teletype-code-exchange/). It helps me to document things. 
+Personal archive of code bits for the [Teletype](https://monome.org/docs/modular/teletype/) eurorack module. Way smarter people with way smarter ideas share on [Lines](https://llllllll.co/t/teletype-code-exchange/). Writing out how each line works helps me understand things. 
