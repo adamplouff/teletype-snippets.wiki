@@ -1,5 +1,6 @@
 With a row of 16 buttons, it is possible to store each row in one pattern slot as a 16-bit binary number. 6 rows of 16 steps * 8 trigger pages (768 values) may be stored in just 48 Teletype pattern slots. Pattern values 0-5 store page 1, 6-11 page 2, etc.
 
+## Create buttons
 `#I`  
 `G.BTX 0 0 0 1 1 1 3 8 16 6`  
 `G.FDR 0 0 7 8 1 2 3 8`  
@@ -8,7 +9,7 @@ With a row of 16 buttons, it is possible to store each row in one pattern slot a
 
 **2** - Create a fader, id `0`, in the bottom left of the grid (x `0`, y `7`), `8` buttons wide, `1` button tall, `2` is the fader type (coarse, horizontal dot), `3` brightness when off, triggering script `8`
 
-
+## Manage presses
 `#8`  
 `J + G.BTNY A; K G.BTNX`  
 `IF G.BTNV: P J BSET P J K`  
@@ -26,7 +27,7 @@ With a row of 16 buttons, it is possible to store each row in one pattern slot a
 
 **5** - Loop 95 times (for each button) and run script 7.
 
-
+## Update buttons
 `#7`  
 `K + A / I 16`  
 `G.BTN.V I BGET P K WRP I 0 15`  
