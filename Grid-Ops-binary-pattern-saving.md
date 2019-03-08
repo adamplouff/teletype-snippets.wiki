@@ -1,15 +1,15 @@
 Storing the states of multiple rows of 16 buttons in pages. 
 
-With a row of 16 buttons, it is possible to store each row in one pattern slot as a 16-bit binary number. 6 rows of 16 steps * 8 trigger pages (768 values) may be stored in just 48 Teletype pattern slots. Pattern values 0-5 store page 1, 6-11 page 2, etc.
+With a row of 16 buttons, it is possible to store each row in one pattern slot as a 16-bit binary number. 6 rows of 16 steps * 8 pages (768 values) may be stored in just 48 Teletype pattern slots. Pattern values 0-5 store page 1, 6-11 page 2, etc.
 
 ## Create buttons
 `#I`  
 `G.BTX 0 0 0 1 1 1 3 8 16 6`  
 `G.FDR 0 0 7 8 1 2 3 8`  
 
-**1** - Create 96 buttons, starting at the id `0`, top left (x `0`, y `0`), size of `1` by `1`, latching, `3` brightness when off, triggering script `8`, `16` columns, `6` rows.  
+**1** - The 6 rows of 16 toggle buttons. Create 96 buttons, starting at the id `0`, top left (x `0`, y `0`), size of `1` by `1`, latching, `3` brightness when off, triggering script `8`, `16` columns, `6` rows.  
 
-**2** - Create a fader, id `0`, in the bottom left of the grid (x `0`, y `7`), `8` buttons wide, `1` button tall, `2` is the fader type (coarse, horizontal dot), `3` brightness when off, triggering script `8`
+**2** - The page switcher. Create a fader, id `0`, in the bottom left of the grid (x `0`, y `7`), `8` buttons wide, `1` button tall, `2` is the fader type (coarse, horizontal dot), `3` brightness when off, triggering script `8`
 
 ## Manage presses
 `#8`  
