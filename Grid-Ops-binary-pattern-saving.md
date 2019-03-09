@@ -27,13 +27,13 @@ With a row of 16 buttons, it is possible to store each row in one pattern slot a
 
 **4** - Both the buttons and the fader trigger this same script. Set A to the pressed fader value * 6. This is used to offset the patter slot for rows - page 1 to patterns 0-5, page 2 to patterns 6-11.
 
-**5** - Loop 95 times (for each button) and run script 7.
+**5** - Loop 96 times (for each button) and run script 7.
 
 ## Update buttons
 `#7`  
 `K + A / I 16`  
 `G.BTN.V I BGET P K WRP I 0 15`  
 
-**1** - Each time this is run it is being iterated for each of the 96 buttons. Set `K` to the page-pattern offset + current button's row number. `/ I 16` gets the row number because Teletype rounds decimal places values down so `I` with a value less than 16 becomes 0, 16-31 becomes 1, 32-47 becomes 3.
+**1** - Each time this is run it is being iterated for each of the 96 buttons. Set `K` to the page-pattern offset + current button's row number. `/ I 16` gets the row number because Teletype rounds decimal places values down so `I` with a value less than 16 becomes 0, 16-31 becomes 1, 32-47 becomes 2.
 
 **2** - Set the current button's (`G.BTN.V I`) value to the bit (`WRP I 0 15`) from the number from the pattern for the button's row, offset by the current page (`P K`).
